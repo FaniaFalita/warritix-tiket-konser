@@ -1,0 +1,1340 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   TAILWIND DIRECTIVES (Bawaan Laravel Breeze)
+   ========================================================================== */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   1. GLOBAL & VARIABLES (Desain Kustom WARRITIX)
+   ========================================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #10111b !important;
+    color: #ffffff !important;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+:root {
+    --background: #10111b;
+    --surface: #191b2a;
+    --purple: #9275ff;
+    --text-muted: #a5a6b5;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 2px solid #b6a5ff;
+    outline-offset: 3px;
+}
+
+/* ==========================================================================
+   2. NAVBAR & BUTTONS 
+   ========================================================================== */
+
+.navbar {
+    height: 82px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #10111b;
+    border-bottom: 1px solid #292a39;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.logo span,
+.footer h3 span {
+    color: var(--purple);
+}
+
+.nav-menu {
+    display: flex;
+    gap: 35px;
+}
+
+.nav-menu a {
+    color: var(--text-muted);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-menu a:hover {
+    color: white;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 14px;
+}
+
+.login-btn {
+    background: transparent !important;
+    color: #ffffff !important;
+    border: 1px solid var(--purple) !important;
+    padding: 10px 20px !important;
+    border-radius: 7px !important;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+    background: var(--purple) !important;
+    color: #ffffff !important;
+}
+
+.register-btn,
+.primary-btn {
+    background: var(--purple) !important;
+    color: white !important;
+    padding: 12px 22px;
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   3. HERO SECTION
+   ========================================================================== */
+
+.hero {
+    min-height: 490px;
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 85% 45%, #38305e 0%, transparent 45%),
+        #10111b;
+}
+
+.hero-content {
+    max-width: 570px;
+    position: relative;
+    z-index: 1;
+}
+
+.eyebrow {
+    color: var(--purple);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.12;
+    margin: 22px 0;
+    color: white;
+}
+
+.hero h1 span {
+    color: var(--purple);
+}
+
+.hero-content p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 32px;
+}
+
+.primary-btn {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn:hover,
+.register-btn:hover {
+    background: #7857e8 !important;
+}
+
+.hero-decoration {
+    width: 340px;
+    height: 340px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-circle {
+    width: 270px;
+    height: 270px;
+    border: 1px solid #9275ff;
+    border-radius: 50%;
+    box-shadow: 0 0 90px #7457d455;
+    background: radial-gradient(circle, #6e53b444, transparent 70%);
+}
+
+.hero-label {
+    position: absolute;
+    text-align: center;
+    transform: rotate(-10deg);
+}
+
+.hero-label span {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: #c2b4ff;
+    margin-bottom: 12px;
+}
+
+.hero-label strong {
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+/* ==========================================================================
+   4. SEARCH SECTION
+   ========================================================================== */
+
+.search-section {
+    padding: 0 10%;
+    margin-top: -28px;
+    position: relative;
+    z-index: 2;
+}
+
+.search-box {
+    background: #202232;
+    border: 1px solid #35364a;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.search-input {
+    flex: 1;
+}
+
+.search-input label {
+    display: block;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.search-input input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+    font-size: 14px;
+}
+
+.search-input input::placeholder {
+    color: #77798d;
+}
+
+.search-box button {
+    background: var(--purple);
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* ==========================================================================
+   5. CONCERT SECTION & FILTERS
+   ========================================================================== */
+
+.concert-section {
+    padding: 90px 10%;
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    margin: 12px 0;
+    color: white;
+}
+
+.section-heading p {
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.category-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 22px;
+}
+
+.filter-btn {
+    padding: 10px 16px;
+    border: 1px solid #393b50;
+    border-radius: 30px;
+    background: #191b2a;
+    color: #c6c6d2;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #9275ff;
+    border-color: #9275ff;
+    color: white;
+}
+
+.view-all {
+    border: none;
+    background: transparent;
+    color: #b6a5ff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.concert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.concert-card {
+    background: var(--surface);
+    border: 1px solid #2b2d3e;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.concert-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--purple);
+}
+
+.concert-card[hidden] {
+    display: none !important;
+}
+
+.concert-poster {
+    height: 230px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.poster-one {
+    background:
+        radial-gradient(circle at 80% 20%, #f49aeb, transparent 35%),
+        linear-gradient(135deg, #392a72, #16132f);
+}
+
+.poster-two {
+    background:
+        radial-gradient(circle at 80% 20%, #ffb2d2, transparent 35%),
+        linear-gradient(135deg, #8a315f, #241b40);
+}
+
+.poster-three {
+    background:
+        radial-gradient(circle at 80% 20%, #e8b36b, transparent 35%),
+        linear-gradient(135deg, #5c3b32, #171522);
+}
+
+.poster-tag {
+    align-self: flex-start;
+    background: #ffffff22;
+    border: 1px solid #ffffff44;
+    padding: 7px 10px;
+    border-radius: 4px;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.favorite-btn {
+    align-self: flex-end;
+    width: 38px;
+    height: 38px;
+    border: 1px solid #ffffff55;
+    border-radius: 50%;
+    background: #17132f99;
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.favorite-btn.is-favorite {
+    color: #ff7195;
+    background: #ffffff22;
+}
+
+.poster-text small {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.poster-text h3 {
+    font-size: 30px;
+    line-height: 1;
+    margin-top: 10px;
+    color: white;
+}
+
+.concert-info {
+    padding: 20px;
+}
+
+.category {
+    color: #b7a6ff;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.concert-info h3 {
+    font-size: 17px;
+    margin: 12px 0;
+    color: white;
+}
+
+.concert-info p {
+    color: var(--text-muted);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.concert-bottom {
+    border-top: 1px solid #343547;
+    margin-top: 20px;
+    padding-top: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.concert-bottom small,
+.concert-bottom strong {
+    display: block;
+}
+
+.concert-bottom small {
+    color: var(--text-muted);
+    font-size: 10px;
+    margin-bottom: 5px;
+}
+
+.concert-bottom strong {
+    font-size: 14px;
+    color: white;
+}
+
+.ticket-btn {
+    background: #9275ff22;
+    color: #c0b3ff;
+    border: 1px solid #9275ff66;
+    padding: 9px 15px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+/* ==========================================================================
+   6. MODAL POP-UP SYSTEM 
+   ========================================================================== */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(6px);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal.active {
+    display: flex !important;
+}
+
+.modal-content {
+    background-color: #191b2a;
+    border: 1px solid #2b2d3e;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 450px;
+    position: relative;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    text-align: left;
+}
+
+.close-modal {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    color: #a5a6b5;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    background: transparent;
+    border: none;
+}
+
+.close-modal:hover {
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   6B. MODAL FORM (LOGIN, REGISTER, DETAIL, BOOKING)
+   ========================================================================== */
+
+.modal-content .eyebrow {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.modal-content h2 {
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 8px;
+    padding-right: 30px;
+    color: #ffffff;
+}
+
+.modal-content > p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.modal-content form {
+    margin-top: 12px;
+}
+
+.modal-content form label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #d8d8e4;
+    margin: 16px 0 8px;
+}
+
+.modal-content form input,
+.modal-content form select {
+    display: block;
+    width: 100%;
+    padding: 13px 15px;
+    background: #202232;
+    border: 1px solid #35364a;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.modal-content form input::placeholder {
+    color: #77798d;
+}
+
+.modal-content form input:focus,
+.modal-content form select:focus {
+    outline: none;
+    border-color: var(--purple);
+    box-shadow: 0 0 0 3px #9275ff33;
+}
+
+.modal-content form select option {
+    background: #202232;
+    color: #ffffff;
+}
+
+/* Warna autofill browser agar tidak putih/biru terang */
+.modal-content form input:-webkit-autofill,
+.modal-content form input:-webkit-autofill:hover,
+.modal-content form input:-webkit-autofill:focus {
+    -webkit-text-fill-color: #ffffff;
+    -webkit-box-shadow: 0 0 0 1000px #202232 inset;
+    caret-color: #ffffff;
+    transition: background-color 9999s ease-in-out 0s;
+}
+
+.toggle-password {
+    user-select: none;
+    font-size: 16px;
+    line-height: 1;
+}
+
+.toggle-password:hover {
+    opacity: 0.8;
+}
+
+.modal-submit {
+    display: block;
+    width: 100%;
+    margin-top: 24px;
+    padding: 14px;
+    background: var(--purple);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.modal-submit:hover {
+    background: #7857e8;
+}
+
+.modal-submit:active {
+    transform: scale(0.98);
+}
+
+.modal-content .modal-switch {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.modal-content .modal-switch a {
+    color: #b6a5ff;
+    font-weight: 600;
+}
+
+.modal-content .modal-switch a:hover {
+    text-decoration: underline;
+}
+
+/* Modal detail & booking */
+
+.detail-price {
+    border-top: 1px solid #343547;
+    margin-top: 20px;
+    padding-top: 17px;
+}
+
+.detail-price small {
+    display: block;
+    color: var(--text-muted);
+    font-size: 11px;
+    margin-bottom: 5px;
+}
+
+.detail-price h3 {
+    font-size: 22px;
+    color: #ffffff;
+}
+
+.modal-content > .modal-submit {
+    margin-top: 22px;
+}
+
+.booking-summary {
+    background: #202232;
+    border: 1px solid #35364a;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-top: 20px;
+}
+
+.booking-summary p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--text-muted);
+    font-size: 13px;
+    margin: 6px 0;
+}
+
+.booking-summary strong {
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   6C. HALAMAN DETAIL KONSER, PILIH KURSI & CHECKOUT
+   ========================================================================== */
+
+a.ticket-btn {
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+a.ticket-btn:hover {
+    background: var(--purple);
+    color: #ffffff;
+}
+
+.page-wrap {
+    padding: 50px 10% 90px;
+}
+
+.back-link {
+    display: inline-block;
+    color: #b6a5ff;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+.back-link:hover {
+    color: #ffffff;
+}
+
+.detail-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 380px;
+    gap: 30px;
+    align-items: start;
+}
+
+.detail-banner {
+    height: 280px;
+    padding: 24px;
+    border: 1px solid #2b2d3e;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.detail-banner .poster-text h2 {
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1.05;
+    margin-top: 10px;
+    color: #ffffff;
+}
+
+.detail-card {
+    background: var(--surface);
+    border: 1px solid #2b2d3e;
+    border-radius: 12px;
+    padding: 26px;
+    margin-top: 22px;
+}
+
+.detail-layout .detail-main > .detail-card:first-child {
+    margin-top: 0;
+}
+
+.detail-card h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: #ffffff;
+}
+
+.detail-title {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin: 12px 0;
+    color: #ffffff;
+}
+
+.detail-desc {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    border-top: 1px solid #343547;
+    padding-top: 22px;
+}
+
+.info-wide {
+    grid-column: span 2;
+}
+
+.info-item small {
+    display: block;
+    color: var(--text-muted);
+    font-size: 11px;
+    margin-bottom: 6px;
+}
+
+.info-item strong {
+    font-size: 15px;
+    color: #ffffff;
+}
+
+/* Daftar jenis tiket */
+
+.type-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.type-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 18px;
+    background: #202232;
+    border: 1px solid #35364a;
+    border-radius: 10px;
+}
+
+.type-item strong {
+    font-size: 16px;
+    color: #ffffff;
+}
+
+.type-item p {
+    color: var(--text-muted);
+    font-size: 13px;
+    margin: 6px 0 10px;
+}
+
+.type-price {
+    font-weight: 700;
+    color: #c0b3ff;
+    white-space: nowrap;
+}
+
+.perk-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.perk-list li {
+    font-size: 11px;
+    color: #c0b3ff;
+    background: #9275ff22;
+    border: 1px solid #9275ff44;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+/* Syarat & ketentuan */
+
+.terms-list {
+    list-style: decimal;
+    padding-left: 20px;
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.terms-list li + li {
+    margin-top: 8px;
+}
+
+/* Panel kanan */
+
+.ticket-panel {
+    position: sticky;
+    top: 24px;
+    background: var(--surface);
+    border: 1px solid #2b2d3e;
+    border-radius: 12px;
+    padding: 26px;
+}
+
+.ticket-panel h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.panel-note {
+    display: block;
+    color: var(--text-muted);
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 6px 0 14px;
+}
+
+.panel-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #d8d8e4;
+    margin: 16px 0 8px;
+}
+
+.panel-input {
+    display: block;
+    width: 100%;
+    padding: 13px 15px;
+    background: #202232;
+    border: 1px solid #35364a;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.panel-input:focus {
+    outline: none;
+    border-color: var(--purple);
+    box-shadow: 0 0 0 3px #9275ff33;
+}
+
+.ticket-option {
+    display: block;
+    cursor: pointer;
+    margin-bottom: 10px;
+}
+
+.ticket-option input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.ticket-option-body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    background: #202232;
+    border: 1px solid #35364a;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.ticket-option-body strong {
+    display: block;
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.ticket-option-body small {
+    display: block;
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 4px;
+    line-height: 1.5;
+}
+
+.ticket-option-body em {
+    font-style: normal;
+    font-weight: 700;
+    font-size: 13px;
+    color: #c0b3ff;
+    white-space: nowrap;
+}
+
+.ticket-option:hover .ticket-option-body {
+    border-color: #9275ff88;
+}
+
+.ticket-option input:checked + .ticket-option-body {
+    border-color: var(--purple);
+    background: #9275ff22;
+    box-shadow: 0 0 0 3px #9275ff22;
+}
+
+.ticket-option input:focus-visible + .ticket-option-body {
+    outline: 2px solid #b6a5ff;
+    outline-offset: 2px;
+}
+
+.panel-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #343547;
+    margin-top: 18px;
+    padding-top: 16px;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.panel-total strong {
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.agree-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 16px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--text-muted);
+    cursor: pointer;
+}
+
+.agree-box input {
+    margin-top: 3px;
+    accent-color: #9275ff;
+}
+
+/* Ringkasan */
+
+.summary-list {
+    border-top: 1px solid #343547;
+    padding-top: 6px;
+    margin-top: 6px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 10px 0;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.summary-row strong {
+    color: #ffffff;
+    text-align: right;
+}
+
+.form-error {
+    background: #ff71951a;
+    border: 1px solid #ff719555;
+    color: #ff9db5;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+/* Denah kursi */
+
+.seat-map {
+    overflow-x: auto;
+    padding: 10px 0 6px;
+}
+
+.stage-bar {
+    width: 80%;
+    margin: 0 auto 30px;
+    padding: 12px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 6px;
+    color: #c2b4ff;
+    background: linear-gradient(180deg, #9275ff44, transparent);
+    border-top: 3px solid var(--purple);
+    border-radius: 50% 50% 0 0 / 14px 14px 0 0;
+}
+
+.seat-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 8px;
+    min-width: max-content;
+}
+
+.row-label {
+    width: 24px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-muted);
+}
+
+.seat {
+    width: 34px;
+    height: 34px;
+    border: 1px solid #393b50;
+    border-radius: 8px 8px 4px 4px;
+    background: #202232;
+    color: #c6c6d2;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.15s;
+}
+
+.seat.aisle-after {
+    margin-right: 22px;
+}
+
+.seat:hover:not(.taken) {
+    border-color: var(--purple);
+    background: #9275ff33;
+}
+
+.seat.selected {
+    background: var(--purple);
+    border-color: var(--purple);
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.seat.taken {
+    background: #181926;
+    border-color: #26273a;
+    color: #4a4b5e;
+    cursor: not-allowed;
+}
+
+.seat-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid #343547;
+    font-size: 12px;
+    color: var(--text-muted);
+}
+
+.seat-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.seat-dot {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    background: #202232;
+    border: 1px solid #393b50;
+}
+
+.seat-dot.selected {
+    background: var(--purple);
+    border-color: var(--purple);
+}
+
+.seat-dot.taken {
+    background: #181926;
+    border-color: #26273a;
+}
+
+.modal-submit:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+/* Checkout */
+
+.checkout-box {
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+.checkout-box .detail-card {
+    margin-top: 0;
+}
+
+.checkout-back {
+    text-align: center;
+    margin-top: 18px;
+}
+
+/* Pembayaran & hasil pembayaran */
+
+.countdown-box {
+    background: #9275ff1a;
+    border: 1px solid #9275ff44;
+    color: #c0b3ff;
+    padding: 12px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.countdown-box strong {
+    font-size: 17px;
+    color: #ffffff;
+    margin-left: 6px;
+}
+
+.pay-note {
+    text-align: center;
+    margin-top: 14px;
+}
+
+.result-box {
+    text-align: center;
+}
+
+.status-icon {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 22px;
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.status-icon.success {
+    background: #2ecc7122;
+    border: 2px solid #2ecc71;
+    color: #2ecc71;
+}
+
+.status-icon.waiting {
+    background: #f5a62322;
+    border: 2px solid #f5a623;
+    color: #f5a623;
+}
+
+.status-icon.failed {
+    background: #ff719522;
+    border: 2px solid #ff7195;
+    color: #ff7195;
+}
+
+.booking-code {
+    display: inline-block;
+    background: #202232;
+    border: 1px dashed #9275ff88;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #ffffff;
+}
+
+.result-box .summary-list {
+    text-align: left;
+    margin-top: 26px;
+}
+
+.result-box .panel-total {
+    text-align: left;
+}
+
+.result-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.result-actions .modal-submit {
+    margin-top: 0;
+    text-align: center;
+}
+
+.btn-outline {
+    background: transparent !important;
+    border: 1px solid var(--purple) !important;
+    color: #c0b3ff !important;
+}
+
+.btn-outline:hover {
+    background: #9275ff22 !important;
+}
+
+@media (max-width: 900px) {
+    .page-wrap { padding: 35px 5% 70px; }
+    .detail-layout { grid-template-columns: 1fr; }
+    .ticket-panel { position: static; }
+    .detail-banner { height: 220px; }
+    .detail-banner .poster-text h2 { font-size: 32px; }
+    .info-grid { grid-template-columns: 1fr; }
+    .info-wide { grid-column: auto; }
+    .seat { width: 30px; height: 30px; }
+}
+
+/* ==========================================================================
+   7. FOOTER
+========================================================================== */
+
+.footer {
+padding: 45px 10%;
+background: #191b2a;
+text-align: center;
+border-top: 1px solid #292a39;
+}
+
+.footer h3 {
+font-size: 23px;
+margin-bottom: 12px;
+color: white;
+}
+
+.footer p,
+.footer small {
+color: var(--text-muted);
+font-size: 12px;
+line-height: 2.2;
+}
+
+/* ==========================================================================
+8. RESPONSIVE
+========================================================================== */
+
+@media (max-width: 768px) {
+.navbar { padding: 0 5%; }
+.nav-menu { display: none; }
+.hero { padding: 70px 7%; min-height: 420px; }
+.hero-decoration { display: none; }
+.search-section { padding: 0 5%; }
+.search-box { flex-direction: column; align-items: stretch; }
+.concert-section { padding: 65px 5%; }
+.concert-grid { grid-template-columns: 1fr; }
+.section-heading h2 { font-size: 24px; }
+}
